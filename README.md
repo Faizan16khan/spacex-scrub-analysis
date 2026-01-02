@@ -52,13 +52,21 @@ This analysis is constrained by public data availability, limited sample size, a
 
 ## Repo Structure
 
-data/
-  └── raw and processed datasets
-
-notebooks/
-  ├── 01_data_collection.ipynb
-  ├── 02_ops_eda.ipynb
-  ├── 03_weather_eda.ipynb
-  ├── 04_baseline_models.ipynb
-  ├── 05_combined_analysis.ipynb
-  └── 06_decision_tree_interpretation.ipynb
+```text
+spacex-scrub-analysis/
+├── README.md
+├── data/
+│   ├── raw/                 # Intended for immutable raw data (not persisted here)
+│   └── processed/           # Cleaned and feature-engineered datasets
+│       ├── full_data.csv
+│       ├── ops_data.csv
+│       ├── ops_eda_data.csv
+│       ├── ops_weather_merged.csv
+│       └── weather_data.csv
+└── notebooks/
+    ├── 01_data_collection.ipynb
+    ├── 02_ops_eda.ipynb
+    ├── 03_weather_eda.ipynb
+    ├── 04_baseline_models.ipynb
+    ├── 05_combined_analysis.ipynb
+    └── 06_decision_tree_interpretation.ipynb
